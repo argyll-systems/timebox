@@ -2,6 +2,15 @@
 
 Notable changes to Timebox.
 
+## 0.6
+
+### Raft
+
+- Messages reach a restarted peer right away, on a new connection
+- A connection to a peer that stops acknowledging data closes after 5 seconds, on Linux and macOS
+- A node listens on its Raft port before its advertised name resolves
+- Changes that only advance the commit index skip the fsync, and a restart recovers that index from the applied entries
+
 ## 0.5
 
 ### Querying
