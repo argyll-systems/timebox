@@ -4,7 +4,7 @@ package check
 import (
 	"fmt"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 // Distinct returns timebox.ErrDuplicateAggregate when two requests in one append name the same

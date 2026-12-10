@@ -7,7 +7,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 func TestAppend(t *testing.T) {

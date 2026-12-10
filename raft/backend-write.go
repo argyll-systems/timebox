@@ -3,8 +3,8 @@ package raft
 import (
 	"context"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/internal/check"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/internal/check"
 )
 
 // Append proposes every append mutation through the local Raft node

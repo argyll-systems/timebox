@@ -4,9 +4,9 @@ import (
 	"bytes"
 	"slices"
 
-	"github.com/kode4food/timebox"
-	bin "github.com/kode4food/timebox/internal/binary"
-	"github.com/kode4food/timebox/internal/check"
+	"github.com/argyll-systems/timebox"
+	bin "github.com/argyll-systems/timebox/internal/binary"
+	"github.com/argyll-systems/timebox/internal/check"
 )
 
 type (

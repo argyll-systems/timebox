@@ -7,7 +7,7 @@ import (
 
 	"go.etcd.io/raft/v3"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 func (b *Backend) propose(

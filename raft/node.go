@@ -14,7 +14,7 @@ import (
 	"go.etcd.io/raft/v3/raftpb"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 type (

@@ -1,4 +1,4 @@
-baseURL = "https://kode4food.github.io/timebox/"
+baseURL = "https://argyll-systems.github.io/timebox/"
 locale = "en-us"
 title = "Timebox"
 
@@ -26,5 +26,5 @@ title = "Timebox"
   BookSearch = true
   BookToC = true
   BookLogo = "img/logo.png"
-  BookRepo = "https://github.com/kode4food/timebox"
+  BookRepo = "https://github.com/argyll-systems/timebox"
   BookEditPath = "edit/main/docs/content"

@@ -9,8 +9,8 @@ import (
 	"github.com/redis/go-redis/v9"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
-	tbredis "github.com/kode4food/timebox/redis"
+	"github.com/argyll-systems/timebox"
+	tbredis "github.com/argyll-systems/timebox/redis"
 )
 
 func TestOpenBadConfig(t *testing.T) {

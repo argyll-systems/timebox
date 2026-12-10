@@ -3,7 +3,7 @@ package redis
 import (
 	"strings"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 const keySeparator = ':'

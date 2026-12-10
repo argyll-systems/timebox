@@ -3,7 +3,7 @@ package postgres
 import (
 	"errors"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 // Config configures a Postgres Backend

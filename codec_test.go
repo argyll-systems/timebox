@@ -8,8 +8,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
-	bin "github.com/kode4food/timebox/internal/binary"
+	"github.com/argyll-systems/timebox"
+	bin "github.com/argyll-systems/timebox/internal/binary"
 )
 
 func TestJSONCodec(t *testing.T) {

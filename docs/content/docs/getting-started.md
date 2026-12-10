@@ -13,15 +13,15 @@ weight: 10
 ## Install
 
 ```sh
-go get github.com/kode4food/timebox@latest
+go get github.com/argyll-systems/timebox@latest
 ```
 
 Backend packages are part of the same module:
 
 ```go
 import (
-    "github.com/kode4food/timebox"
-    "github.com/kode4food/timebox/memory"
+    "github.com/argyll-systems/timebox"
+    "github.com/argyll-systems/timebox/memory"
 )
 ```
 
@@ -106,4 +106,4 @@ account, err := accounts.Get(accountID)
 events, err := store.GetEvents(accountID, 0)
 ```
 
-Continue with [Tutorial: Place an Order]({{< relref "/docs/tutorial" >}}). [`examples/order.go`](https://github.com/kode4food/timebox/blob/main/examples/order.go) shows a larger order lifecycle.
+Continue with [Tutorial: Place an Order]({{< relref "/docs/tutorial" >}}). [`examples/order.go`](https://github.com/argyll-systems/timebox/blob/main/examples/order.go) shows a larger order lifecycle.

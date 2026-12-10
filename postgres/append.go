@@ -9,8 +9,8 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/internal/check"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/internal/check"
 )
 
 type encodedEvents struct {

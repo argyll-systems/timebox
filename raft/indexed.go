@@ -6,7 +6,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 // GetAggregateStatus returns the current derived status for one aggregate

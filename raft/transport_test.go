@@ -8,7 +8,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox/raft"
+	"github.com/argyll-systems/timebox/raft"
 )
 
 const (

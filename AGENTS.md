@@ -2,7 +2,7 @@
 
 ## Project
 
-Event-sourcing persistence library for Go. Module: `github.com/kode4food/timebox`.
+Event-sourcing persistence library for Go. Module: `github.com/argyll-systems/timebox`.
 
 Timebox provides append-only aggregate event storage with optimistic concurrency, multi-aggregate transactions, snapshots, status and tag indexing, durable scheduling, durable queues, archiving, and pluggable memory, PostgreSQL, Redis, and Raft backends.
 

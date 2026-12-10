@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"errors"
 
-	bin "github.com/kode4food/timebox/internal/binary"
+	bin "github.com/argyll-systems/timebox/internal/binary"
 )
 
 type (

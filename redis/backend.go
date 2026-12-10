@@ -9,8 +9,8 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/internal/check"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/internal/check"
 )
 
 // Backend implements timebox.Backend using Redis/Valkey

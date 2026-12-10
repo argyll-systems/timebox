@@ -8,9 +8,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
-	bin "github.com/kode4food/timebox/internal/binary"
-	"github.com/kode4food/timebox/raft"
+	"github.com/argyll-systems/timebox"
+	bin "github.com/argyll-systems/timebox/internal/binary"
+	"github.com/argyll-systems/timebox/raft"
 )
 
 func TestCommandType(t *testing.T) {

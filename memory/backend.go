@@ -9,8 +9,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/internal/check"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/internal/check"
 )
 
 type (

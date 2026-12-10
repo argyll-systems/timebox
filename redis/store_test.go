@@ -9,9 +9,9 @@ import (
 	"github.com/alicebob/miniredis/v2"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/internal/compliance"
-	tbredis "github.com/kode4food/timebox/redis"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/internal/compliance"
+	tbredis "github.com/argyll-systems/timebox/redis"
 )
 
 func TestStore(t *testing.T) {

@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	bin "github.com/kode4food/timebox/internal/binary"
+	bin "github.com/argyll-systems/timebox/internal/binary"
 )
 
 func TestAppendReadUint32(t *testing.T) {

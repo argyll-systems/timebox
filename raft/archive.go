@@ -3,7 +3,7 @@ package raft
 import (
 	"context"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 // Archive archives an aggregate and removes it from active storage

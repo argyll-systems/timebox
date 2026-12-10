@@ -20,7 +20,7 @@ Timebox is a small, opinionated event sourcing library for Go with append-only e
 ## Quick Start
 
 ```sh
-go get github.com/kode4food/timebox@latest
+go get github.com/argyll-systems/timebox@latest
 ```
 
 Start with the in-memory backend, define a state constructor and appliers, then execute a command:
@@ -46,7 +46,7 @@ order, err := orders.Exec(orderID,
 )
 ```
 
-The complete runnable [order example](https://github.com/kode4food/timebox/blob/main/examples/order.go) shows an aggregate lifecycle using Redis.
+The complete runnable [order example](https://github.com/argyll-systems/timebox/blob/main/examples/order.go) shows an aggregate lifecycle using Redis.
 
 → [Build the order tutorial]({{< relref "/docs/tutorial" >}})
 

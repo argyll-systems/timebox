@@ -15,7 +15,7 @@ The finished program uses the in-memory backend, so it runs anywhere. The final 
 mkdir timebox-orders
 cd timebox-orders
 go mod init example.com/timebox-orders
-go get github.com/kode4food/timebox@latest
+go get github.com/argyll-systems/timebox@latest
 ```
 
 Create `main.go` with the package and imports:
@@ -27,8 +27,8 @@ import (
     "errors"
     "fmt"
 
-    "github.com/kode4food/timebox"
-    "github.com/kode4food/timebox/memory"
+    "github.com/argyll-systems/timebox"
+    "github.com/argyll-systems/timebox/memory"
 )
 ```
 
@@ -487,7 +487,7 @@ stock: 7 available, 0 reserved, 3 shipped
 history: 3 events; shipped index: 1; customer index: 1
 ```
 
-The complete runnable source is in [`examples/tutorial/main.go`](https://github.com/kode4food/timebox/blob/main/examples/tutorial/main.go).
+The complete runnable source is in [`examples/tutorial/main.go`](https://github.com/argyll-systems/timebox/blob/main/examples/tutorial/main.go).
 
 ## 11. Use Durable Storage
 

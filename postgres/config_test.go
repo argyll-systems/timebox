@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox/postgres"
+	"github.com/argyll-systems/timebox/postgres"
 )
 
 func TestDefaultConfig(t *testing.T) {

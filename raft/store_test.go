@@ -5,9 +5,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/internal/compliance"
-	"github.com/kode4food/timebox/raft"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/internal/compliance"
+	"github.com/argyll-systems/timebox/raft"
 )
 
 func TestStore(t *testing.T) {

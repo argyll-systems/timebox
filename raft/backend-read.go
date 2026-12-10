@@ -1,7 +1,7 @@
 package raft
 
 import (
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 // LoadEvents loads events for one aggregate starting at the requested sequence

@@ -11,8 +11,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/raft"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/raft"
 )
 
 type counterState struct {

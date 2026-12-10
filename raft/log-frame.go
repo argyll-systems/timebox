@@ -10,7 +10,7 @@ import (
 
 	"go.etcd.io/raft/v3/raftpb"
 
-	bin "github.com/kode4food/timebox/internal/binary"
+	bin "github.com/argyll-systems/timebox/internal/binary"
 )
 
 const (

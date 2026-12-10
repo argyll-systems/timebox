@@ -3,7 +3,7 @@ package raft
 import (
 	"sync"
 
-	"github.com/kode4food/timebox"
+	"github.com/argyll-systems/timebox"
 )
 
 type (

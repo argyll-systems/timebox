@@ -6,8 +6,8 @@ import (
 	"log"
 	"maps"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/redis"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/redis"
 )
 
 type (

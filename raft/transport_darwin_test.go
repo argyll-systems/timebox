@@ -9,7 +9,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"golang.org/x/sys/unix"
 
-	"github.com/kode4food/timebox/raft"
+	"github.com/argyll-systems/timebox/raft"
 )
 
 func TestTransportUserTimeout(t *testing.T) {

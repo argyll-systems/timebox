@@ -12,8 +12,8 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/postgres"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/postgres"
 )
 
 func withTestDatabase(

@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox/redis"
+	"github.com/argyll-systems/timebox/redis"
 )
 
 func TestDefaultConfig(t *testing.T) {

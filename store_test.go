@@ -8,8 +8,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/timebox"
-	"github.com/kode4food/timebox/memory"
+	"github.com/argyll-systems/timebox"
+	"github.com/argyll-systems/timebox/memory"
 )
 
 type (

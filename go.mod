@@ -1,12 +1,12 @@
-module github.com/kode4food/timebox
+module github.com/argyll-systems/timebox
 
 go 1.27.0
 
 require (
 	github.com/alicebob/miniredis/v2 v2.39.0
+	github.com/argyll-systems/lru v0.0.0-20261210090512-4e213e6b4e89
 	github.com/dgraph-io/badger/v4 v4.9.6
 	github.com/jackc/pgx/v5 v5.11.0
-	github.com/kode4food/lru v0.0.0-20260821124822-50bd9a308b71
 	github.com/redis/go-redis/v9 v9.23.0
 	github.com/stretchr/testify v1.12.1
 	go.etcd.io/raft/v3 v3.7.0
