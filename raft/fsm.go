@@ -113,7 +113,7 @@ func (f *fsm) applyAppendsTx(b *kvBucket, reqs []*timebox.AppendRequest) (*Apply
 	return &ApplyResult{Appends: reqs}, nil
 }
 
-func (f *fsm) writeAppendTx(b *kvBucket, meta *AggregateMeta, req *timebox.AppendRequest) error {
+func (*fsm) writeAppendTx(b *kvBucket, meta *AggregateMeta, req *timebox.AppendRequest) error {
 	encodedID := encodeAggregateID(req.ID)
 	if req.Delete {
 		if err := deleteAggregateTx(b, encodedID, meta); err != nil {
@@ -140,7 +140,7 @@ func (f *fsm) writeAppendTx(b *kvBucket, meta *AggregateMeta, req *timebox.Appen
 	return b.Put(AggregateMetaKey(encodedID), marshalMeta(meta))
 }
 
-func (f *fsm) applySnapshotTx(b *kvBucket, cmd *SnapshotCommand) (*ApplyResult, error) {
+func (*fsm) applySnapshotTx(b *kvBucket, cmd *SnapshotCommand) (*ApplyResult, error) {
 	encodedID := encodeAggregateID(cmd.ID)
 	metaKey := AggregateMetaKey(encodedID)
 	snapshotKey := aggregateSnapshotKey(encodedID)

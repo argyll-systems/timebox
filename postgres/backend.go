@@ -216,7 +216,7 @@ func (b *Backend) SaveSnapshot(req timebox.SnapshotRequest) error {
 	return tx.Commit(ctx)
 }
 
-func (b *Backend) loadSnapshotState(
+func (*Backend) loadSnapshotState(
 	ctx context.Context, tx pgx.Tx, key string,
 ) (snapshotState, bool, error) {
 	var res snapshotState
@@ -230,14 +230,14 @@ func (b *Backend) loadSnapshotState(
 	return res, true, nil
 }
 
-func (b *Backend) insertAggregate(
+func (*Backend) insertAggregate(
 	ctx context.Context, tx pgx.Tx, key string, parts []string,
 ) error {
 	_, err := tx.Exec(ctx, sqlInsertAggregate, key, parts)
 	return err
 }
 
-func (b *Backend) loadEvents(
+func (*Backend) loadEvents(
 	ctx context.Context, q querier, r eventRange,
 ) ([]*timebox.Event, error) {
 	rows, err := q.Query(ctx, sqlGetEvents, r.key, r.fromSeq)

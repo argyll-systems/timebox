@@ -245,7 +245,7 @@ func (s *Scheduler) retryItem(item *heapItem) {
 	heap.Push(s.heap, item)
 }
 
-func (s *Scheduler) logError(ctx context.Context, key timebox.ScheduleKey, err error) {
+func (*Scheduler) logError(ctx context.Context, key timebox.ScheduleKey, err error) {
 	if errors.Is(err, ErrRetry) {
 		return
 	}

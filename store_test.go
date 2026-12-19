@@ -379,41 +379,41 @@ func combinedIndexer(events []*timebox.Event) []*timebox.Index {
 	return res
 }
 
-func (f *fakeBackend) Close() error {
+func (*fakeBackend)Close() error {
 	return nil
 }
 
-func (f *fakeBackend) Append(...timebox.AppendRequest) error {
+func (*fakeBackend)Append(...timebox.AppendRequest) error {
 	return nil
 }
 
-func (f *fakeBackend) LoadEvents(timebox.LoadEventsRequest) (*timebox.EventsResult, error) {
+func (*fakeBackend)LoadEvents(timebox.LoadEventsRequest) (*timebox.EventsResult, error) {
 	return &timebox.EventsResult{}, nil
 }
 
-func (f *fakeBackend) LoadSnapshot(timebox.LoadSnapshotRequest) (*timebox.SnapshotRecord, error) {
+func (*fakeBackend)LoadSnapshot(timebox.LoadSnapshotRequest) (*timebox.SnapshotRecord, error) {
 	return &timebox.SnapshotRecord{}, nil
 }
 
-func (f *fakeBackend) SaveSnapshot(timebox.SnapshotRequest) error {
+func (*fakeBackend)SaveSnapshot(timebox.SnapshotRequest) error {
 	return nil
 }
 
-func (f *fakeBackend) GetAggregateStatus(timebox.AggregateID) (string, error) {
+func (*fakeBackend)GetAggregateStatus(timebox.AggregateID) (string, error) {
 	return "", nil
 }
 
-func (f *fakeBackend) ListAggregatesByStatus(timebox.StatusQuery) ([]timebox.StatusEntry, error) {
+func (*fakeBackend)ListAggregatesByStatus(timebox.StatusQuery) ([]timebox.StatusEntry, error) {
 	return nil, nil
 }
 
-func (f *fakeBackend) GetAggregateTags(
+func (*fakeBackend)GetAggregateTags(
 	...timebox.AggregateID,
 ) (map[timebox.AggregateID][]string, error) {
 	return nil, nil
 }
 
-func (f *fakeBackend) Archive(timebox.AggregateID) error {
+func (*fakeBackend)Archive(timebox.AggregateID) error {
 	return nil
 }
 

@@ -104,7 +104,7 @@ func (b *Backend) appendArchiveEventTx(
 	return err
 }
 
-func (b *Backend) deleteAggregateTx(ctx context.Context, tx pgx.Tx, key string) error {
+func (*Backend) deleteAggregateTx(ctx context.Context, tx pgx.Tx, key string) error {
 	batch := &pgx.Batch{}
 	stmts := []string{sqlDeleteEvents, sqlDeleteSnapshot, sqlDeleteTags, sqlDeleteStatus}
 	for _, q := range stmts {
