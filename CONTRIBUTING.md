@@ -4,6 +4,8 @@ Timebox is a technically governed, politically neutral open-source project. Its 
 
 Contributors are welcome regardless of background, identity, nationality, political belief, or personal affiliation. What matters here is the quality of the work, the quality of the collaboration, and alignment with Timebox's goals.
 
+Contributions take the form of issues rather than pull requests. The project has people who can write code. What it needs is people who care enough to wear the product manager's hat, one issue at a time.
+
 These guidelines apply to Timebox's repositories, issue trackers, discussions, chat spaces, documentation, events, and other official project infrastructure.
 
 ## Technical Merit
@@ -22,7 +24,7 @@ Contributions are evaluated on their technical merit and value to Timebox. Relev
 
 Reputation, seniority, popularity, and volume of participation do not entitle anyone to have a proposal accepted. A contributor's personal beliefs, identity, and affiliations are irrelevant to evaluating their work.
 
-A technically sound contribution may still be declined when it conflicts with Timebox's direction, introduces disproportionate complexity, creates an unacceptable maintenance burden, or compromises the coherence of the system. A good patch is not automatically the right patch for Timebox.
+A technically sound contribution may still be declined when it conflicts with Timebox's direction, introduces disproportionate complexity, creates an unacceptable maintenance burden, or compromises the coherence of the system. A good idea is not automatically the right idea for Timebox.
 
 ## Political Neutrality
 
